@@ -1,0 +1,40 @@
+# Cogent Coatings — WooCommerce Redesign & Maintenance (Case Study)
+
+*[Leer en español](README.es.md)*
+
+Case study of my work as the primary technical resource for **cogentcoatings.com**, a live U.S.-based WooCommerce store (~1,600 orders, ~200 products), from 2024 to the present.
+
+> **Note:** This is a live client site. This repository is documentation only. It contains no client source code, credentials, database exports, or customer/order data.
+
+## My role
+
+- Primary technical resource for the store: troubleshooting, maintenance, and updates.
+- Worked directly with the owner to prioritize requests, with a high degree of autonomy.
+- Kept versioned technical documentation and deployment checklists for every change.
+
+## Projects in this case study
+
+| # | Project | Summary |
+|---|---------|---------|
+| 1 | [Full redesign in staging](docs/01-staging-redesign.md) | Redesigning the whole site in a local LocalWP environment so the live store and its order data stay safe. |
+| 2 | [Subscription product fixes](docs/02-subscription-fixes.md) | Fixed add-to-cart validation, shipping quotes that failed, and hidden products showing up in reorder lists. |
+| 3 | [Post-migration cleanup](docs/03-post-migration-cleanup.md) | Fixed images (132 records, 375 thumbnails), the cart page, category pages, and the checkout layout after a migration and theme change. |
+
+## How I work
+
+1. **Reproduce:** confirm the problem on the live site and in staging, using browser DevTools.
+2. **Find the root cause:** trace the failure to its source, whether settings, data, scripts, or theme, instead of patching the symptom.
+3. **Protect the data:** back up the database before every bulk change, and make risky changes in staging first.
+4. **Fix and verify:** test end to end with real test orders through cart, checkout, and shipping.
+5. **Document:** record each change in versioned documentation and the deployment checklist.
+
+AI tools (Claude, Claude Code) help me diagnose problems and write diagnostic scripts faster. I review and test everything they produce before it reaches the store.
+
+## Tech
+
+WordPress · WooCommerce · WooCommerce Subscriptions · WooCommerce AJAX API · JavaScript · HTML/CSS · MySQL · LocalWP · Browser DevTools
+
+## Contact
+
+**Daniel Uribe**, WordPress / WooCommerce Developer · New Jersey
+uribearciladaniel@gmail.com · Bilingual (English/Spanish)

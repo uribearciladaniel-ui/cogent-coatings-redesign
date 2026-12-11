@@ -1,0 +1,11 @@
+# Safety net: this repo is documentation only. Never commit client files.
+wp-config.php
+.env
+*.env
+*.sql
+*.sql.gz
+*.zip
+*.log
+wp-content/uploads/
+.DS_Store
+Thumbs.db
