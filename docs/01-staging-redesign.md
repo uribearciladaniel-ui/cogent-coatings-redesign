@@ -1,6 +1,6 @@
 # 1. Full Site Redesign (Divi → Custom Storefront Child Theme)
 
-**Period:** April – November 2026 · **Status:** finished and tested locally; the production migration is ready and waiting on hosting access.
+**Period:** April – November 2026 · **Status:** live on cogentcoatings.com.
 **Tools:** WordPress 6.9, WooCommerce 10.7, PHP 8.2, MySQL 8.0, Storefront, ACF, WPC Composite Products, Subscriptions for WooCommerce, Fluent Forms, FiboSearch, UPS Shipping, Stripe / PayPal, JavaScript (vanilla + jQuery), CSS, Python (rembg), WP-CLI, LocalWP
 
 ## Context
@@ -80,7 +80,7 @@ Hero carousel · trust bar ("Trusted by 2,000+ refinishers", "25+ years in busin
 
 ## Security review
 
-Audited the site copy and the installed plugins. A production malware scan and a review of admin users are the first step of the launch plan, along with removing unneeded or abandoned plugins.
+Audited the site copy and the installed plugins. The launch plan included a production malware scan, a review of admin users, and removal of unneeded or abandoned plugins.
 
 ## Timeline (from file dates)
 

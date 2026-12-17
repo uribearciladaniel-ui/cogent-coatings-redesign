@@ -6,7 +6,7 @@
 **Rubro:** tienda B2B de productos profesionales para restaurar bañeras (WooCommerce)
 **Rol:** desarrollador WordPress / WooCommerce, front-end y back-end
 **Período:** abril – noviembre de 2026
-**Estado:** terminado y probado en local. La migración a producción está lista y en pausa, esperando acceso al hosting (Bluehost).
+**Estado:** en vivo en cogentcoatings.com.
 
 ---
 
@@ -175,7 +175,7 @@ En lugar de reemplazar la base de datos de producción (que tiene pedidos y susc
 
 ## 9. Seguridad y auditoría
 
-- Auditoría de la copia del sitio y de los plugins instalados. El escaneo de malware en producción y la revisión de los usuarios administradores son el primer paso del plan de lanzamiento.
+- Auditoría de la copia del sitio y de los plugins instalados. El plan de lanzamiento incluyó el escaneo de malware en producción y la revisión de los usuarios administradores.
 - Inventario de plugins innecesarios o abandonados para limpiarlos.
 
 ---

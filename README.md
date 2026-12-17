@@ -16,7 +16,7 @@ Case study of my work as the primary technical resource for **cogentcoatings.com
 
 | # | Project | Summary |
 |---|---------|---------|
-| 1 | [Full site redesign](docs/01-staging-redesign.md) | Rebuilt the whole front end as a custom Storefront child theme (Divi → Storefront) with its own design system, product page, checkout, and content pages. Finished and tested locally (April – November 2026). |
+| 1 | [Full site redesign](docs/01-staging-redesign.md) | Rebuilt the whole front end as a custom Storefront child theme (Divi → Storefront) with its own design system, product page, checkout, and content pages. Now live on the store (built April – November 2026). |
 | 2 | [Subscription product fixes](docs/02-subscription-fixes.md) | Fixed add-to-cart validation, shipping quotes that failed, and hidden products showing up in reorder lists. |
 | 3 | [Post-migration cleanup](docs/03-post-migration-cleanup.md) | Fixed images (132 records, 375 thumbnails), the cart page, category pages, and the checkout layout after a migration and theme change. |
 | 4 | [Pro Kit subscription logic](docs/04-pro-kit-subscription.md) | Size-based pricing, correct recurring charges, per-box UPS shipping with credits, and the full kit carried into every renewal. |
